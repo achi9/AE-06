@@ -155,6 +155,6 @@ ppc_bars_grouped(Y, Y_pred, group = dat_ae6$race2)
 mcmc_intervals(fit_ord_reg, regex_pars = "ors") + geom_vline(aes(xintercept = 1), color = "gray")
 
 
-print(fit_ord_reg, pars = "ors")
+print(fit_ord_reg, pars = "ors") 
 
 ```

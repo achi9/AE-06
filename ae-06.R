@@ -110,7 +110,7 @@ stan_data <- list(
 fit_ord_reg <- sampling(ord_reg, stan_data)
 traceplot(fit_ord_reg, pars = c("alpha", "beta"))
 print(fit_ord_reg,pars=c("alpha","beta"))
-library(MASS)
+library(MASS) 
 summary(polr(ordinal ~ race2, data = dat_ae6))
 Y_pred <- rstan::extract(fit_ord_reg, pars = "Y_pred")$Y_pred
 ppc_dens_overlay(Y, Y_pred[1:100, ]) # bad
